@@ -1,0 +1,23 @@
+# ============================================
+# MetaGPT 软件开发自动化系统依赖
+# ============================================
+
+# LLM 集成
+langchain-openai==0.1.0
+openai==1.30.0
+langchain==0.2.0
+
+# Web 框架
+fastapi==0.111.0
+uvicorn[standard]==0.30.0
+pydantic==2.7.0
+
+# 配置管理
+python-dotenv==1.0.0
+
+# 测试
+pytest==8.2.0
+pytest-asyncio==0.23.0
+
+# 工具库
+python-multipart==0.0.9
